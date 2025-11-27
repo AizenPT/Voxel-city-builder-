@@ -1,0 +1,5 @@
+{
+  "name": "Voxel City Builder",
+  "description": "A Minecraft-inspired voxel world builder with terrain generation, building systems, and autonomous NPCs that navigate roads.",
+  "requestFramePermissions": []
+}
